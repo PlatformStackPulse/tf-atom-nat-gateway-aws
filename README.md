@@ -30,7 +30,7 @@ from the [tf-label](https://github.com/PlatformStackPulse/tf-label) context.
 
 ```hcl
 module "nat_gateway" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-nat-gateway-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-nat-gateway-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
